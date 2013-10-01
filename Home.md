@@ -42,6 +42,33 @@ Instructions for building hsdis (for Windows) are here: [Building hsdis on Windo
 JavaFX (JAVA_HOME/jre/lib/jfxrt.jar) and tools.jar (JDK_HOME/lib/tools.jar) are required to run JITWatch.
 
 Example launch script (Linux):
-``#!/bin/sh
-export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar
-$JDK_HOME/bin/java -cp $CP com.chrisnewland.jitwatch.launch.LaunchUI``
+``#!/bin/sh``
+``export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar``
+``$JDK_HOME/bin/java -cp $CP com.chrisnewland.jitwatch.launch.LaunchUI``
+
+### Found a bug?
+Please report it using the [Issue Tracker](https://github.com/AdoptOpenJDK/jitwatch/issues)
+
+### Screenshots
+**Main JITWatch application window.**
+![Main JITWatch application window](http://www.chrisnewland.com/images/jitwatch/main.png)
+**Configure JITWatch by mounting src trees, class folders, and jars.**
+![Configure JITWatch by mounting src trees, class folders, and jars](http://www.chrisnewland.com/images/jitwatch/config.png)
+**Browse the package tree and inspect methods.**
+![Browse the package tree and inspect methods](http://www.chrisnewland.com/images/jitwatch/results.png)
+**Right click a method to show source, bytecode, and assembly.**
+![Right click a method to show source, bytecode, and assembly](http://www.chrisnewland.com/images/jitwatch/context.png)
+**View source code of method.**
+![View source code of method](http://www.chrisnewland.com/images/jitwatch/source.png)
+**View bytecode of method.**
+![View bytecode of method](http://www.chrisnewland.com/images/jitwatch/bytecode.png)
+**View the assembly language for the method.**
+![View the assembly language for the method](http://www.chrisnewland.com/images/jitwatch/assembly.png)
+**Chart of compilations over time. Selected method is shown.**
+![Chart of compilations over time. Selected method is shown](http://www.chrisnewland.com/images/jitwatch/chart.png)
+**Toplists of largest native methods, highest bytecode count, longest compile time, etc.**
+![Toplists of largest native methods, highest bytecode count, longest compile time, etc](http://www.chrisnewland.com/images/jitwatch/toplist.png)
+**Histograms of compile times, method sizes, etc.**
+![Histograms of compile times, method sizes, etc.](http://www.chrisnewland.com/images/jitwatch/histo.png)
+**Statistics on JIT compilations made by HotSpot.**
+![Statistics on JIT compilations made by HotSpot.](http://www.chrisnewland.com/images/jitwatch/stats.png)
