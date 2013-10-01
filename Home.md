@@ -1,32 +1,41 @@
 ***
+
 ### Description
 A tool for understanding the behaviour of the Java HotSpot Just-In-Time (JIT) compiler during the execution of your program.
 
 Works by processing the hotspot.log file output by the JVM.
 
 I built this tool as a learning vehicle to gain a better understanding of HotSpot and JavaFX.
+
 ***
+
 ### Why would I use this tool?
 * To verify whether methods you believe to be performance-critical were JIT-compiled during the program's execution.
 * To learn when your performance-critical methods were compiled.
 * For visualising the effects of tuning JVM compilation thresholds.
 * To gain a better understanding of the HotSpot JIT compiler.
 * To have a nice interface for inspecting method bytecode and assembly?
+
 ***
+
 ### Features
 * Browse class trees and view which methods were JIT-compiled, when JIT-compilation occurred, and information about the compilation.
 * Mount your source, jars, and class trees to jump to the source, bytecode, and assembly for a method.
 * Plot JIT compilations over time and visualise when a method was JIT-compiled.
 * View toplists of the largest native methods, methods with most bytecodes, longest compilation times, etc.
 * Open sourced under the Simplified BSD licence.
+
 ***
+
 ### Download Binary Jar
 Don't fancy building it yourself? Download the binary jar from my personal website.
 
 **You do understand the security implications of running this binary right?**
 
 [Download JITWatch binary jar](http://www.chrisnewland.com/images/jitwatch.jar)
+
 ***
+
 ### Instructions
 To generate the hotspot.log file used by JITWatch run your program with the following JVM switches.
 
@@ -49,10 +58,42 @@ Example launch script (Linux):
 ``export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar``
 
 ``$JDK_HOME/bin/java -cp $CP com.chrisnewland.jitwatch.launch.LaunchUI``
+
 ***
+
 ### Found a bug?
 Please report it using the [Issue Tracker](https://github.com/AdoptOpenJDK/jitwatch/issues)
+
 ***
+
+### Acknowledgements
+Thanks to [Martijn Verburg](https://twitter.com/karianna) for maven help and lots of useful suggestions!
+
+Thanks to [Dr Heinz Kabutz](https://twitter.com/heinzkabutz) and the participants of [JCrete 2013](http://wikieducator.org/JCrete2013:Schedule) for an amazing unconference and inspiring me to up my Java game.
+
+The idea for building this tool came after reading [The Well Grounded Java Developer](http://www.manning.com/evans/) by [Ben Evans](https://twitter.com/kittylyst) and [Martijn Verburg](https://twitter.com/karianna).
+
+***
+
+### Want to know more about HotSpot logs?
+
+[Oracle HotSpot Internals wiki](https://wikis.oracle.com/display/HotSpotInternals/LogCompilation+overview)
+
+[My "Understanding HotSpot Logs" session at the JCrete (un)conference (Open Spaces)](http://wikieducator.org/JCrete2013:Understanding_HotSpot_Logs)
+
+[Slides on Understanding HotSpot Logs](http://commons.wikimedia.org/wiki/File:Understanding_HotSpot_Logs.pdf)
+
+***
+
+### Feedback
+Love it? Hate it? Want a new feature? Let me know!
+
+Twitter: [@chriswhocodes](https://twitter.com/chriswhocodes)
+
+Email  : chris@chrisnewland.com
+
+***
+
 ### Screenshots
 **Main JITWatch application window.**
 
