@@ -43,7 +43,9 @@ JavaFX (JAVA_HOME/jre/lib/jfxrt.jar) and tools.jar (JDK_HOME/lib/tools.jar) are 
 
 Example launch script (Linux):
 ``#!/bin/sh``
+
 ``export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar``
+
 ``$JDK_HOME/bin/java -cp $CP com.chrisnewland.jitwatch.launch.LaunchUI``
 
 ### Found a bug?
