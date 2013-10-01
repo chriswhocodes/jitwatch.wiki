@@ -43,7 +43,7 @@ To generate the hotspot.log file used by JITWatch run your program with the foll
 
 The hotspot.log file is generated in the program execution directory.
 
-If you want to use the -XX:+PrintAssembly switch to view the assembly language (disassembled JIT-compiled native code) then you need to use a debug JVM build or have built the hsdis (HotSpot disassembler) binary. The source for hsdis is part of OpenJDK.
+If you want to use the ``-XX:+PrintAssembly`` switch to view the assembly language (disassembled JIT-compiled native code) then you need to use a debug JVM build or have built the hsdis (HotSpot disassembler) binary. The source for hsdis is part of OpenJDK.
 
 Instructions for building hsdis (for Windows) are here: [Building hsdis on Windows](http://dropzone.nfshost.com/hsdis.htm)
 
@@ -77,7 +77,9 @@ The idea for building this tool came after reading [The Well Grounded Java Devel
 
 ### Want to know more about HotSpot logs?
 
-[Oracle HotSpot Internals wiki](https://wikis.oracle.com/display/HotSpotInternals/LogCompilation+overview)
+[Oracle HotSpot Internals wiki LogCompilation](https://wikis.oracle.com/display/HotSpotInternals/LogCompilation+overview)
+
+[Oracle HotSpot Internals wiki PrintAssembly](https://wikis.oracle.com/display/HotSpotInternals/PrintAssembly)
 
 [My "Understanding HotSpot Logs" session at the JCrete (un)conference (Open Spaces)](http://wikieducator.org/JCrete2013:Understanding_HotSpot_Logs)
 
