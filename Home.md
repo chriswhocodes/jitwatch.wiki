@@ -42,6 +42,7 @@ Instructions for building hsdis (for Windows) are here: [Building hsdis on Windo
 JavaFX (JAVA_HOME/jre/lib/jfxrt.jar) and tools.jar (JDK_HOME/lib/tools.jar) are required to run JITWatch.
 
 Example launch script (Linux):
+
 ``#!/bin/sh``
 
 ``export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar``
