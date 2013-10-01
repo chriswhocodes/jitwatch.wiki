@@ -29,9 +29,9 @@ Don't fancy building it yourself? Download the binary jar from my personal websi
 ### Instructions
 To generate the hotspot.log file used by JITWatch run your program with the following JVM switches.
 
-The hotspot.log file is generated in the program execution directory.
-
 ``-XX:+UnlockDiagnosticVMOptions -XX:+TraceClassLoading -XX:+LogCompilation -XX:+PrintAssembly``
+
+The hotspot.log file is generated in the program execution directory.
 
 If you want to use the -XX:+PrintAssembly switch to view the assembly language (disassembled JIT-compiled native code) then you need to use a debug JVM build or have built the hsdis (HotSpot disassembler) binary. The source for hsdis is part of OpenJDK.
 
