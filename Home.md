@@ -27,10 +27,10 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 
 ***
 
-### Download Binary Jar
-Don't fancy building it yourself? Download the binary jar from my personal website.
+### Download a pre-built jar
+Don't fancy building it yourself? Download the pre-built jar from my personal website.
 
-**You do understand the security implications of running this binary right?**
+**You do understand the security implications of running this jar right? (hint: no sandbox)**
 
 [Download JITWatch binary jar](http://www.chrisnewland.com/images/jitwatch.jar)
 
