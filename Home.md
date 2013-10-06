@@ -89,6 +89,8 @@ The idea for building this tool came after reading [The Well Grounded Java Devel
 
 [Slides on Understanding HotSpot Logs](http://commons.wikimedia.org/wiki/File:Understanding_HotSpot_Logs.pdf)
 
+[More on performance tuning](https://wiki.openjdk.java.net/display/HotSpot/PerformanceTechniques)
+
 ***
 
 ### Feedback
