@@ -32,6 +32,8 @@ Don't fancy building it yourself? Download the pre-built jar from my personal we
 
 **You do understand the security implications of running this jar right? (hint: no sandbox)**
 
+Last Built: 6th October 2013
+
 [Download jitwatch.jar](http://www.chrisnewland.com/images/jitwatch.jar)
 
 ***
