@@ -49,6 +49,9 @@ If you want to use the ``-XX:+PrintAssembly`` switch to view the assembly langua
 
 Instructions for building hsdis (for Windows) are here: [Building hsdis on Windows](http://dropzone.nfshost.com/hsdis.htm)
 
+Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux]
+(http://www.chrisnewland.com/building-hsdis-on-linux-amd64-on-debian-369)
+
 ``-XX:+TraceClassLoading`` is used to ensure that classes with no JIT-compiled methods still appear in the class tree. It is safe to exclude this VM option if you don't need to see them.
 
 JavaFX (JAVA_HOME/jre/lib/jfxrt.jar) and tools.jar (JDK_HOME/lib/tools.jar) are required to run JITWatch.
