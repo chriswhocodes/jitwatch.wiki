@@ -30,9 +30,9 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 ### Download a pre-built jar
 Don't fancy building it yourself? Download the pre-built jar from my personal website.
 
-**You do understand the security implications of running this jar right? (hint: no sandbox)**
+**You do understand the security implications of running this jar right? (full access to your computer)**
 
-Last Built: 29th November 2013
+Last Built: 16th January 2013
 
 [Download jitwatch.jar](http://www.chrisnewland.com/images/jitwatch.jar)
 
