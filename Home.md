@@ -146,6 +146,10 @@ Email  : chris@chrisnewland.com
 
 ![Histograms of compile times, method sizes, etc.](http://www.chrisnewland.com/images/jitwatch/histo.png)
 
+**TriView combined source, bytecode, assembly viewer.**
+
+![TriView combined source, bytecode, assembly viewer.](http://www.chrisnewland.com/images/jitwatch/triview.png)
+
 **Statistics on JIT compilations made by HotSpot.**
 
 ![Statistics on JIT compilations made by HotSpot.](http://www.chrisnewland.com/images/jitwatch/stats.png)
