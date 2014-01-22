@@ -150,6 +150,10 @@ Email  : chris@chrisnewland.com
 
 ![TriView combined source, bytecode, assembly viewer.](http://www.chrisnewland.com/images/jitwatch/triview.png)
 
+**Bytecode annotations for inlining and branch taken probability.**
+
+![Bytecode annotations for inlining and branch taken probability](http://www.chrisnewland.com/images/jitwatch/annotations.png)
+
 **Statistics on JIT compilations made by HotSpot.**
 
 ![Statistics on JIT compilations made by HotSpot.](http://www.chrisnewland.com/images/jitwatch/stats.png)
