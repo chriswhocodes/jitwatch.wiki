@@ -9,6 +9,11 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 
 ***
 
+### Mailing list
+For usage questions, bug reports, feature requests, and general chat about JIT, HotSpot, JVM, bytecode and performance tuning please join the list at [https://groups.google.com/forum/#!forum/jitwatch](https://groups.google.com/forum/#!forum/jitwatch)
+
+***
+
 ### Why would I use this tool?
 * To verify whether methods you believe to be performance-critical were JIT-compiled during the program's execution.
 * To learn when your performance-critical methods were compiled.
