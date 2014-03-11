@@ -37,7 +37,7 @@ Don't fancy building it yourself? Download the pre-built jar from my personal we
 
 **You do understand the security implications of running this jar right? (full access to your computer)**
 
-Last Built: 22nd January 2013
+Last Built: 11th March 2014
 
 [Download jitwatch.jar](http://www.chrisnewland.com/images/jitwatch.jar)
 
@@ -158,6 +158,11 @@ Email  : chris@chrisnewland.com
 **Bytecode annotations for inlining and branch taken probability.**
 
 ![Bytecode annotations for inlining and branch taken probability](http://www.chrisnewland.com/images/jitwatch/annotations.png)
+
+**Compile Chain showing JIT-compiled and inlined members.**
+
+![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain1.png)
+![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain2.png)
 
 **Statistics on JIT compilations made by HotSpot.**
 
