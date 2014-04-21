@@ -1,4 +1,10 @@
-Update: 2014/04/16 Slides from my LJC lightning talk on JITWatch:
+Update: 2014/04/16
+
+Video introduction to JITWatch
+
+[https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch](https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch)
+
+Slides from my LJC lightning talk on JITWatch:
 
 [http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf)
 ***
