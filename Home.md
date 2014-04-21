@@ -36,13 +36,8 @@ For usage questions, bug reports, feature requests, and general chat about JIT, 
 ***
 
 ### Download a pre-built jar
-Don't fancy building it yourself? Download the pre-built jar from my personal website.
-
-**You do understand the security implications of running this jar right? (full access to your computer)**
-
-Last Built: 11th March 2014
-
-[Download jitwatch.jar](http://www.chrisnewland.com/images/jitwatch.jar)
+Pre-built jars are now produced by Jenkins CI.
+See the README for details
 
 ***
 
