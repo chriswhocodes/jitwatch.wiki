@@ -1,5 +1,3 @@
-Update: 2014/04/16
-
 Video introduction to JITWatch
 
 [https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch](https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch)
@@ -82,6 +80,7 @@ Please report it using the [Issue Tracker](https://github.com/AdoptOpenJDK/jitwa
 
 ### Acknowledgements
 Thanks to [Martijn Verburg](https://twitter.com/karianna) for maven help and lots of useful suggestions!
+Thanks to [Mani Sarkar](https://twitter.com/@theNeomatrix369) for code improvements!
 
 Thanks to [Dr Heinz Kabutz](https://twitter.com/heinzkabutz) and the participants of [JCrete 2013](http://wikieducator.org/JCrete2013:Schedule) for an amazing unconference and inspiring me to up my Java game.
 
