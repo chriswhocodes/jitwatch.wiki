@@ -59,7 +59,7 @@ Instructions for building hsdis (for Windows) are here: [Building hsdis on Windo
 Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux]
 (http://www.chrisnewland.com/building-hsdis-on-linux-amd64-on-debian-369)
 
-``-XX:+TraceClassLoading`` is used to ensure that classes with no JIT-compiled methods still appear in the class tree. It is safe to exclude this VM option if you don't need to see them.
+``-XX:+TraceClassLoading`` is required. This is how JITWatch builds the class model.
 
 JavaFX (JAVA_HOME/jre/lib/jfxrt.jar for jdk1.7 or JAVA_HOME/jre/lib/ext/jfxrt.jar for jdk8) and tools.jar (JDK_HOME/lib/tools.jar) are required to run JITWatch.
 
