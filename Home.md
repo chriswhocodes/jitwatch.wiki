@@ -130,17 +130,25 @@ Email  : chris@chrisnewland.com
 
 ![Right click a method to show source, bytecode, and assembly](http://www.chrisnewland.com/images/jitwatch/context.png)
 
-**View source code of method.**
+**JIT Sandbox: Edit->Compile->Execute->Analyse fast feedback loop.**
 
-![View source code of method](http://www.chrisnewland.com/images/jitwatch/source.png)
+![JIT Sandbox: Edit->Compile->Execute->Analyse fast feedback loop.](http://www.chrisnewland.com/images/jitwatch/sandbox.png)
 
-**View bytecode of method.**
+**JIT Sandbox: Experiment with various HotSpot JIT Compilation options.**
 
-![View bytecode of method](http://www.chrisnewland.com/images/jitwatch/bytecode.png)
+![JIT Sandbox: Experiment with various HotSpot JIT Compilation options.](http://www.chrisnewland.com/images/jitwatch/sandboxconfig.png)
 
-**View the assembly language for the method.**
+**TriView combined source, bytecode, assembly viewer.**
 
-![View the assembly language for the method](http://www.chrisnewland.com/images/jitwatch/assembly.png)
+![TriView combined source, bytecode, assembly viewer.](http://www.chrisnewland.com/images/jitwatch/triview.png)
+
+**Bytecode annotations for inlining and branch taken probability.**
+
+![Bytecode annotations for inlining and branch taken probability](http://www.chrisnewland.com/images/jitwatch/annotations.png)
+
+**Compile Chain showing JIT-compiled and inlined members.**
+
+![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain1.png)
 
 **Chart of compilations over time. Selected method is shown.**
 
@@ -154,18 +162,9 @@ Email  : chris@chrisnewland.com
 
 ![Histograms of compile times, method sizes, etc.](http://www.chrisnewland.com/images/jitwatch/histo.png)
 
-**TriView combined source, bytecode, assembly viewer.**
+**JIT Journal: Find all the log statements associated with a method.**
 
-![TriView combined source, bytecode, assembly viewer.](http://www.chrisnewland.com/images/jitwatch/triview.png)
-
-**Bytecode annotations for inlining and branch taken probability.**
-
-![Bytecode annotations for inlining and branch taken probability](http://www.chrisnewland.com/images/jitwatch/annotations.png)
-
-**Compile Chain showing JIT-compiled and inlined members.**
-
-![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain1.png)
-![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain2.png)
+![JIT Journal: Find all the log statements associated with a method.](http://www.chrisnewland.com/images/jitwatch/journal.png)
 
 **Statistics on JIT compilations made by HotSpot.**
 
