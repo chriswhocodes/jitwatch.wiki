@@ -150,6 +150,10 @@ Email  : chris@chrisnewland.com
 
 ![Compile Chain showing JIT-compiled and inlined members](http://www.chrisnewland.com/images/jitwatch/compilechain1.png)
 
+**Suggestion tool - highlights hot method inlining failures and unpredictable branches.**
+
+![Suggestion tool - highlights hot method inlining failures and unpredictable branches.](http://www.chrisnewland.com/images/jitwatch/suggestions.png)
+
 **Chart of compilations over time. Selected method is shown.**
 
 ![Chart of compilations over time. Selected method is shown](http://www.chrisnewland.com/images/jitwatch/chart.png)
