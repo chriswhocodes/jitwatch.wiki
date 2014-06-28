@@ -126,9 +126,9 @@ Email  : chris@chrisnewland.com
 
 ![Browse the package tree and inspect methods](http://www.chrisnewland.com/images/jitwatch/results.png)
 
-**Right click a method to show source, bytecode, and assembly.**
+**Right click a method to show detailed inspection tools**
 
-![Right click a method to show source, bytecode, and assembly](http://www.chrisnewland.com/images/jitwatch/context.png)
+![Right click a method to show detailed inspection tools](http://www.chrisnewland.com/images/jitwatch/context.png)
 
 **JIT Sandbox: Edit->Compile->Execute->Analyse fast feedback loop.**
 
