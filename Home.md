@@ -116,7 +116,7 @@ Email  : chris@chrisnewland.com
 ### Screenshots
 **Main JITWatch application window.**
 
-![Main JITWatch application window](http://www.chrisnewland.com/images/jitwatch/main.png)
+![Main JITWatch application window](http://www.chrisnewland.com/images/jitwatch/main.png?cb=0)
 
 **Configure JITWatch by mounting src trees, class folders, and jars.**
 
