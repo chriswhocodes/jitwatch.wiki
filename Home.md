@@ -156,7 +156,11 @@ Email  : chris@chrisnewland.com
 
 **Chart of compilations over time. Selected method is shown.**
 
-![Chart of compilations over time. Selected method is shown](http://www.chrisnewland.com/images/jitwatch/chart.png?cb=0)
+![Chart of compilations over time. Selected method is shown](http://www.chrisnewland.com/images/jitwatch/chart.png?cb=1)
+
+**Code cache free space over time.**
+
+![Code cache free space over time.](http://www.chrisnewland.com/images/jitwatch/codecache.png?cb=0)
 
 **Toplists of largest native methods, highest bytecode count, longest compile time, etc.**
 
