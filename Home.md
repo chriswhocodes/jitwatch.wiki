@@ -160,7 +160,7 @@ Email  : chris@chrisnewland.com
 
 **Code cache free space over time.**
 
-![Code cache free space over time.](http://www.chrisnewland.com/images/jitwatch/codecache.png?cb=0)
+![Code cache free space over time.](http://www.chrisnewland.com/images/jitwatch/codecache.png?cb=1)
 
 **Toplists of largest native methods, highest bytecode count, longest compile time, etc.**
 
