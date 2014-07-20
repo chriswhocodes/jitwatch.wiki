@@ -1,12 +1,3 @@
-Video introduction to JITWatch
-
-[https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch](https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch)
-
-Slides from my LJC lightning talk on JITWatch:
-
-[http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf)
-***
-
 ### Description
 A tool for understanding the behaviour of the Java HotSpot Just-In-Time (JIT) compiler during the execution of your program.
 
@@ -15,9 +6,27 @@ Works by processing the hotspot.log file output by the JVM.
 I built this tool as a learning vehicle to gain a better understanding of HotSpot and JavaFX.
 
 ***
+### Video introduction to JITWatch
+
+[https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch](https://skillsmatter.com/skillscasts/5243-chris-newland-hotspot-profiling-with-jit-watch)
+
+### Slides from my LJC lightning talk on JITWatch:
+
+[http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf)
+***
+### JITWatch in the press
+15/07/2014 [http://www.oraclejavamagazine-digital.com/javamagazine/july_august_2014?sub_id=BMDiUzTxiJd78#pg51](http://www.oraclejavamagazine-digital.com/javamagazine/july_august_2014?sub_id=BMDiUzTxiJd78#pg51) *requires free subscription
+
+15/07/2014 [http://zeroturnaround.com/rebellabs/why-it-rocks-to-finally-understand-java-jit-with-jitwatch/](http://zeroturnaround.com/rebellabs/why-it-rocks-to-finally-understand-java-jit-with-jitwatch/)
+
+15/05/2014 [http://blog.paralleluniverse.co/2014/05/15/modern-java-pt3/](http://blog.paralleluniverse.co/2014/05/15/modern-java-pt3/)
+
+***
 
 ### Mailing list
-For usage questions, bug reports, feature requests, and general chat about JIT, HotSpot, JVM, bytecode and performance tuning please join the list at [https://groups.google.com/forum/#!forum/jitwatch](https://groups.google.com/forum/#!forum/jitwatch)
+For usage questions, bug reports, feature requests, and general chat about JIT, HotSpot, JVM, bytecode and performance tuning please join the list at 
+
+[https://groups.google.com/forum/#!forum/jitwatch](https://groups.google.com/forum/#!forum/jitwatch)
 
 ***
 
