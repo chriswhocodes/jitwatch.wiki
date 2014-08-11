@@ -90,6 +90,12 @@ Please report it using the [Issue Tracker](https://github.com/AdoptOpenJDK/jitwa
 
 ***
 
+### Want to contribute?
+Feel free to fork the code and send me a pull request with your changes.
+I'd appreciate if you use the same code formatting. [Here is my Eclipse Java formatting profile](https://www.chrisnewland.com/eclipseprofile.xml)
+
+***
+
 ### Acknowledgements
 Thanks to [Martijn Verburg](https://twitter.com/karianna) for maven help and lots of useful suggestions!
 Thanks to [Mani Sarkar](https://twitter.com/theNeomatrix369) for code improvements!
