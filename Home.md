@@ -81,7 +81,7 @@ Example launch script (Linux):
 
 ``export CP=$JDK_HOME/lib/tools.jar:$JDK_HOME/jre/lib/jfxrt.jar:jitwatch.jar``
 
-``$JDK_HOME/bin/java -cp $CP com.chrisnewland.jitwatch.launch.LaunchUI``
+``$JDK_HOME/bin/java -cp $CP org.adoptopenjdk.jitwatch.launch.LaunchUI``
 
 ***
 
