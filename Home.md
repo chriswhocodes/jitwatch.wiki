@@ -13,9 +13,15 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 ### Slides from my LJC lightning talk on JITWatch:
 
 [http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/HotSpot_Profiling_Using_JITWatch.pdf)
+
+### Slides from JavaOne 2014
+
+[http://www.chrisnewland.com/images/jitwatch/JavaOne_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/JavaOne_JITWatch.pdf)
 ***
-### JITWatch in the press
-15/07/2014 [http://www.oraclejavamagazine-digital.com/javamagazine/july_august_2014?sub_id=BMDiUzTxiJd78#pg51](http://www.oraclejavamagazine-digital.com/javamagazine/july_august_2014?sub_id=BMDiUzTxiJd78#pg51) *requires free subscription
+### JITWatch in the Press
+28/09/2014 [Understanding JIT Compilation with JITWatch part 2 - Java Magazine Sep/Oct 2014](http://www.oraclejavamagazine-digital.com/javamagazine/september_october_2014?sub_id=BMDiUzTxiJd78#pg37)
+
+15/07/2014 [Understanding JIT Compilation with JITWatch part 1 - Java Magazine Jul/Aug 2014](http://www.oraclejavamagazine-digital.com/javamagazine/july_august_2014?sub_id=BMDiUzTxiJd78#pg51)
 
 15/07/2014 [http://zeroturnaround.com/rebellabs/why-it-rocks-to-finally-understand-java-jit-with-jitwatch/](http://zeroturnaround.com/rebellabs/why-it-rocks-to-finally-understand-java-jit-with-jitwatch/)
 
