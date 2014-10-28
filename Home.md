@@ -17,6 +17,10 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 ### Slides from JavaOne 2014
 
 [http://www.chrisnewland.com/images/jitwatch/JavaOne_JITWatch.pdf](http://www.chrisnewland.com/images/jitwatch/JavaOne_JITWatch.pdf)
+
+### Video from JavaOne 2014 (with Ben Evans)
+
+[https://www.parleys.com/play/543f8517e4b06e1184ae40be](https://www.parleys.com/play/543f8517e4b06e1184ae40be)
 ***
 ### JITWatch in the Press
 28/09/2014 [Understanding JIT Compilation with JITWatch part 2 - Java Magazine Sep/Oct 2014](http://www.oraclejavamagazine-digital.com/javamagazine/september_october_2014?sub_id=BMDiUzTxiJd78#pg37)
