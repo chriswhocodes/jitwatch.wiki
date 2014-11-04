@@ -1,4 +1,4 @@
-# How does the suggestion tool work?
+### How does the suggestion tool work?
 Higher scores indicate more serious performance issues.
 
 Scores are weighted by invocation count (so a non-inlined hot method called 50K times will have a higher score than one called 20K times).
