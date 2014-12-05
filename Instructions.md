@@ -3,7 +3,11 @@ To generate the hotspot.log file used by JITWatch run your program with the foll
 
 ``-XX:+UnlockDiagnosticVMOptions -XX:+TraceClassLoading -XX:+LogCompilation -XX:+PrintAssembly``
 
-The hotspot.log file is generated in the program execution directory.
+The hotspot.log file is generated in the program execution directory. From Java 8 onwards the filename will include the process ID of the Java process, e.g. hotspot_pid860.log
+
+If you want to specify the HotSpot log filename use the VM switch
+
+``-XX:LogFile=mylogfile.log``
 
 If you want to use the ``-XX:+PrintAssembly`` switch to view the assembly language (disassembled JIT-compiled native code) then you need to use a debug JVM build or have built the hsdis (HotSpot disassembler) binary. The source for hsdis is part of OpenJDK.
 
