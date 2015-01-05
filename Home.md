@@ -3,15 +3,17 @@ A tool for understanding the behaviour of the Java HotSpot Just-In-Time (JIT) co
 
 Works by processing the hotspot.log file output by the JVM.
 
-I built this tool as a learning vehicle to gain a better understanding of HotSpot and JavaFX.
+This tool started out as a learning vehicle to gain a better understanding of HotSpot and JavaFX.
+
+I hope you find it useful :)
 ***
 
-### Why would I use this tool?
+### Why would I use JITWatch?
 * To verify whether methods you believe to be performance-critical were JIT-compiled during the program's execution.
-* To learn when your performance-critical methods were compiled.
-* For visualising the effects of tuning JVM compilation thresholds.
+* To learn at what point in the execution your performance-critical methods were compiled.
+* To understand the effects of tuning JVM compilation thresholds.
 * To gain a better understanding of the HotSpot JIT compiler.
-* To have a nice interface for inspecting method bytecode and assembly?
+* To see how your source code is translated into bytecode and assembly.
 
 ***
 
@@ -25,5 +27,4 @@ I built this tool as a learning vehicle to gain a better understanding of HotSpo
 ***
 
 ### Download a pre-built jar
-Pre-built jars are now produced by Jenkins CI.
-See the README for details
+[Latest JITWatch jars built by CI](https://adopt-openjdk.ci.cloudbees.com/job/jitwatch/)
