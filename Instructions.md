@@ -22,7 +22,7 @@ Instructions for building hsdis (for Mac OSX) are here: [Building hsdis on Max O
 ``-XX:+TraceClassLoading`` is required. This is how JITWatch builds the class model.
 
 Requirements for running JITWatch are:
-* Oracle JDK or OpenJDK 7 or higher (a JDK is needed as tools.jar is required)
+* Oracle JDK or OpenJDK version 7 or higher (a JDK is needed as tools.jar is required)
 * JavaFX (for the user interface)
 
 JITWatch can be launched from maven using ``mvn exec:java`` or alternatively startup scripts are provided ``launchUI.sh`` for Linux/Mac and ``launchUI.bat`` for Windows.
