@@ -5,3 +5,11 @@ Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux]
 
 Instructions for building hsdis (for Mac OSX) are here: [Building hsdis on Max OSX]
 (https://www.chrisnewland.com/building-hsdis-amd64dylib-on-mac-osx-376)
+
+Note, on Java 9 there is no longer a jre directory so the hsdis binary should be copied to:
+
+on OSX:
+`/Library/Java/JavaVirtualMachines/jdk1.9.0.jdk/Contents/Home/lib/server/`
+
+on Linux:
+`jdk1.9.0/lib/amd64/server/`
