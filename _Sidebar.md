@@ -12,5 +12,6 @@
 1. [Contribute](https://github.com/AdoptOpenJDK/jitwatch/wiki/Contribute)
 1. [Acknowledgements](https://github.com/AdoptOpenJDK/jitwatch/wiki/Acknowledgements)
 1. [Links (learn more)](https://github.com/AdoptOpenJDK/jitwatch/wiki/Links-(learn-more))
+1. [Troubleshooting](https://github.com/AdoptOpenJDK/jitwatch/wiki/Troubleshooting)
 
 
