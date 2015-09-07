@@ -5,6 +5,7 @@
 1. [Screenshots](https://github.com/AdoptOpenJDK/jitwatch/wiki/Screenshots)
 1. [Suggestion Tool](https://github.com/AdoptOpenJDK/jitwatch/wiki/Suggestion-Tool)
 1. [JarScan Tool](https://github.com/AdoptOpenJDK/jitwatch/wiki/JarScan)
+1. [Headless Mode](https://github.com/AdoptOpenJDK/jitwatch/wiki/Headless-Mode)
 1. [JITWatch in the Press](https://github.com/AdoptOpenJDK/jitwatch/wiki/JITWatch-in-the-Press)
 1. [Mailing List](https://github.com/AdoptOpenJDK/jitwatch/wiki/Mailing-List)
 1. [Bug Reports](https://github.com/AdoptOpenJDK/jitwatch/wiki/Bug-Reports)
