@@ -14,11 +14,12 @@ The parameters to headless mode are:
 ```
 Usage: LaunchHeadless <options> <hotspot log file>
 options:
--e	Show parse errors
--m	Show model
--c	Show only compiled methods in model (use with -m)
--s	Show code suggestions
--t	Show compilation timeline
+-e      Show parse errors
+-m      Show model
+-c      Show only compiled methods in model (use with -m)
+-s      Show code suggestions
+-t      Show compilation timeline
+-f      Write output to headless.csv
 ```
 
 The output is CSV format with a vertical bar as a separator "|".
