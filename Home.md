@@ -26,5 +26,16 @@ I hope you find it useful :)
 
 ***
 
-### Download a pre-built jar
-[Latest JITWatch jars built by CI](https://adopt-openjdk.ci.cloudbees.com/job/jitwatch/)
+### Download from Jenkins CI
+[Latest JITWatch jars built by CI](http://chriswhocodes.com:8080)
+
+### Add as a maven dependency
+```xml
+  <dependencies>
+    <dependency>
+      <groupId>com.chrisnewland</groupId>
+      <artifactId>jitwatch</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+  </dependencies>
+```
