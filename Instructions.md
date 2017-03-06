@@ -20,8 +20,66 @@ This requires you to use a debug JVM build or have built the hsdis (HotSpot disa
 
 ``-XX:+TraceClassLoading`` is required for JITWatch to build its class model.
 
+## Running JITWatch
+
 Requirements for running JITWatch are:
 * Oracle JDK or OpenJDK version 7 or higher (a JDK is needed as tools.jar is required)
 * JavaFX or OpenJFX for the user interface
 
-JITWatch can be launched from maven using ``mvn exec:java`` or using the startup scripts provided ``launchUI.sh`` for Linux/Mac and ``launchUI.bat`` for Windows.
+You can run JITWatch with Maven, Gradle or the provided shell scripts.
+
+### Run with Maven
+
+Add JITWatch as a dependency in the pom.xml file:
+
+```xml
+<dependencies>
+    <dependency>
+      <groupId>com.chrisnewland</groupId>
+      <artifactId>jitwatch</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+</dependencies>
+```
+
+Type the command:
+
+```
+mvn exec:java
+```
+
+### Run with Gradle
+
+Create the following Gradle file (`build.gradle`):
+
+```groovy
+plugins {
+    id 'application'
+}
+
+mainClassName = 'org.adoptopenjdk.jitwatch.launch.LaunchUI'
+
+repositories {
+    jcenter()
+}
+
+dependencies {
+    runtime 'com.chrisnewland:jitwatch:1.0.0'
+}
+```
+
+Type the command:
+
+```
+gradle run
+```
+
+If you already have a `build.gradle` file, you can call this file something else, like `jitWatch.gradle`, and then use the following command instead:
+
+```
+gradle -b jitWatch.gradle run
+```
+
+### Run with shell scripts
+
+You can also use the startup scripts provided, ``launchUI.sh`` for Linux/Mac and ``launchUI.bat`` for Windows.
