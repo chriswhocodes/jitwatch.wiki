@@ -1,8 +1,8 @@
 ### Want to know more about HotSpot logs?
 
-[Oracle HotSpot Internals wiki LogCompilation](https://wikis.oracle.com/display/HotSpotInternals/LogCompilation+overview)
+[OpenJDK HotSpot Internals wiki LogCompilation](https://wiki.openjdk.java.net/display/HotSpot/LogCompilation+overview)
 
-[Oracle HotSpot Internals wiki PrintAssembly](https://wikis.oracle.com/display/HotSpotInternals/PrintAssembly)
+[OpenJDK HotSpot Internals wiki PrintAssembly](https://wiki.openjdk.java.net/display/HotSpot/PrintAssembly)
 
 [OpenJDK HotSpot Glossary](http://openjdk.java.net/groups/hotspot/docs/HotSpotGlossary.html)
 
