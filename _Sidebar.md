@@ -14,5 +14,5 @@
 1. [Acknowledgements](https://github.com/AdoptOpenJDK/jitwatch/wiki/Acknowledgements)
 1. [Links (learn more)](https://github.com/AdoptOpenJDK/jitwatch/wiki/Links-(learn-more))
 1. [Troubleshooting](https://github.com/AdoptOpenJDK/jitwatch/wiki/Troubleshooting)
-
+1. [Understanding C1 OSR](https://github.com/AdoptOpenJDK/jitwatch/wiki/Understanding-the-On-Stack-Replacement-(OSR)-optimisation-in-the-HotSpot-C1-compiler)
 
