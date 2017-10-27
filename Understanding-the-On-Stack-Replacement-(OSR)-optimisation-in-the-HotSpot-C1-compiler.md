@@ -78,3 +78,59 @@ So the way C1 implemented OSR saves you from having to think about this peeling:
 **Extra Readings:**
  * JavaOne 2001: [The Java HotSpot™ Virtual Machine Client Compiler: Technology and Application](http://www.reins.altervista.org/java/javaOne2001_2696.pdf), Robert Griesemer, Srdjan Mitrovic, Sun Microsystems, Inc.
  * JavaOne 2002: [Client Compiler for the Java HotSpot™ Virtual Machine: Technology and Application](http://www.oracle.com/technetwork/java/javase/tech/3198-d1-150056.pdf), Tom Rodriguez, Ken Russell, Sun Microsystems, Inc.
+
+**Vladimir Ivanov** ([@iwan0www](https://twitter.com/iwan0www)):
+
+Really nice writeup & exceptional history digging, Kris! :-)
+
+(Disclaimer: I can only guess about motivation behind design decisions in C1 by
+inspecting the code and reading accompanying materials. Also, I'm far behind Kris
+in history digging skills :-))
+
+Quick note: most likely, OSR implementation was simpler initially and some
+complications were added incrementally over its lifetime. For example, OSR
+support in C1 was there from the very beginning (1.3), but C1 HIR was turned
+into SSA form only in 6. (So, no need to worry about Phis.)
+
+While there's a comprehensive answer why C1 starts compiling from the very beginning of the method, it 
+doesn't cover why the rest of the method (after the OSRed loop) is compiled as well.
+
+Key aspect here is that C1 doesn't rely on profiling information during
+compilation.
+
+Compared to C2, C1 kicks in early in startup/warmup (due to low thresholds in
+compilation heuristics) and it makes profile info much less useful (less
+samples & application not in steady state yet). Another consequence is C1 sees
+much more not-yet-executed code during compilation. To avoid recompilations due
+to unresolved method/field or not-yet-loaded class, it extensively uses code
+patching.
+
+So, compiling not-yet-executed code is a viable decision. It allows to save
+resources on recompilations and still produce code of decent quality (modulo
+missed inlining opportunities through calls of not-yet-resolved methods). 
+
+(I deliberately differentiate not-yet-executed code (based on profile info) from dead code (provably unreachable).)
+
+For example, if tiered compilation is off and only C1 is used there's only 1 OSR version produced:
+
+    $ java -XX:TieredStopAtLevel=1 -Xbatch -XX:+PrintCompilation OSRTest
+    ...
+        529   97 %  b  1       OSRTest::main @ 13 (107 bytes)
+        534   98    b  1       OSRTest::main (107 bytes)
+
+On the contrary, C2 aggressively prunes not-yet-executed code and unresolved calls, so has to go through a series of OSRs while makes its way through the code for the first time:
+
+    $ java -XX:-TieredCompilation -Xbatch -XX:+PrintCompilation OSRTest
+    ...
+        404    8 %  b        OSRTest::main @ 13 (107 bytes)
+        427    8 %           OSRTest::main @ 13 (107 bytes)   made not entrant
+        428    9 %  b        OSRTest::main @ 37 (107 bytes)
+        452    9 %           OSRTest::main @ 37 (107 bytes)   made not entrant
+        453   10 %  b        OSRTest::main @ 61 (107 bytes)
+        471   10 %           OSRTest::main @ 61 (107 bytes)   made not entrant
+        471   11 %  b        OSRTest::main @ 85 (107 bytes)
+        492   11 %           OSRTest::main @ 85 (107 bytes)   made not entrant
+
+And that's only comparing C1 vs C2. In tiered mode, they serve different purposes, but I won't dive into that here.  
+
+Hope it helps.
