@@ -4,7 +4,7 @@ Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux]
 (http://www.chrisnewland.com/building-hsdis-on-linux-amd64-on-debian-369)
 
 Ready to use script for:
-  1. [Ubuntu x64](https://gist.github.com/nimatrueway/ef188a01693764153a6d5b8ee5bf28fc)
+  1. [Ubuntu x64](https://gist.github.com/zajacmp3/0b779636c4a86da2c8576376a9634f64)
 
 Instructions for building hsdis (for Mac OSX) are here: [Building hsdis on Max OSX]
 (https://www.chrisnewland.com/updated-instructions-for-building-hsdis-on-osx-417)
