@@ -30,7 +30,7 @@ You can run JITWatch with Maven, Gradle or the provided shell scripts.
 
 ### Run with Maven
 
-Add JITWatch as a dependency in the pom.xml file:
+Create the following Maven file (pom.xml):
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" 
