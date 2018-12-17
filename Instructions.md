@@ -33,13 +33,47 @@ You can run JITWatch with Maven, Gradle or the provided shell scripts.
 Add JITWatch as a dependency in the pom.xml file:
 
 ```xml
-<dependencies>
-    <dependency>
-      <groupId>com.chrisnewland</groupId>
-      <artifactId>jitwatch</artifactId>
-      <version>1.0.0</version>
-    </dependency>
-</dependencies>
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>jitwatch</groupId>
+    <artifactId>jitwatch-run</artifactId>
+    <version>1.3.0</version>
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>exec-maven-plugin</artifactId>
+                    <version>LATEST</version>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>java</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <mainClass>org.adoptopenjdk.jitwatch.launch.LaunchUI</mainClass>
+                        <arguments>
+                            <argument>foo</argument>
+                            <argument>bar</argument>
+                        </arguments>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.chrisnewland</groupId>
+            <artifactId>jitwatch</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+</project>      
 ```
 
 Type the command:
