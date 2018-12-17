@@ -55,11 +55,7 @@ Add JITWatch as a dependency in the pom.xml file:
                         </execution>
                     </executions>
                     <configuration>
-                        <mainClass>org.adoptopenjdk.jitwatch.launch.LaunchUI</mainClass>
-                        <arguments>
-                            <argument>foo</argument>
-                            <argument>bar</argument>
-                        </arguments>
+                        <mainClass>org.adoptopenjdk.jitwatch.launch.LaunchUI</mainClass>                   
                     </configuration>
                 </plugin>
             </plugins>
