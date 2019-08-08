@@ -23,3 +23,12 @@ If scrolling is painfully slow in TriView, particularly on an older system, try 
 
 ### Large Heap Sizes
 If loading a log file of several hundred megabytes or more and using a larger heap size (e.g. 10G+), try "-XX:+UseG1GC" in JVM arguments
+
+## Inconsistent/corrupted logs on Windows
+On Windows, there is no way on the command line to gracefully shutdown a JVM.  A graceful shutdown is required for the JVM to fully flush the JIT logs for JITWatch to parse.  The workaround is to ask the JVM to load an agent jar where the agent jar requests that the loading JVM execute a graceful shutdown.   Two open source tools can assist here: 
+* A simple agent jar that requests a graceful shutdown (but you must write code to load it):  https://github.com/everit-org/javaagent-shutdown
+* Command line utility to find JVMs based on a partial-text search of the command line and load the preceding agent jar:  https://github.com/JDASoftwareGroup/graceful-kill-java
+** Currently works only with OpenJDK 8 (sorry).   Pull requests welcome for later versions!
+
+## Log not fully read by JITWatch
+For large log files (e.g. 300MB+) with some errors, JITWatch fails to fully load the log file the first time.  The symptom is that classes known to be JIT compiled are not listed as JIT compiled.   The workaround is simply to hit Reset and Start.   The second attempt will consistently load the entire log file.  
