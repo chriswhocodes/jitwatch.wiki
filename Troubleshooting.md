@@ -14,7 +14,7 @@ The HotSpot VM writes LogCompilation information to a temporary file per JIT com
 If you stop the VM with SIGQUIT (kill -9) the VM does not combine the logs. Stopping the program with a System.exit() or using a SIGTERM (kill) signal will ensure the logs are combined.
 
 ## Scrolling painfully slow in TriView in OpenJDK 8
-The combination of both recommendations below turned JITWatch from unusable to awesome.  Your mileage may vary but the tricks are worth noting.  
+The combination of both recommendations below turned JITWatch from unusable to awesome for one user's experience.  Your mileage may vary but the tricks are worth noting.  
 ### JavaFX and unsupported GPU
 If scrolling is painfully slow in TriView, particularly on an older system, try "-Dprism.order=sw" in JVM arguments.   
 
