@@ -32,4 +32,4 @@ On Windows, there is no way on the command line to gracefully shutdown a JVM.  A
   * Currently works only with OpenJDK 8 (sorry).   Pull requests welcome for later versions!
 
 ### Log not fully read by JITWatch
-For large log files (e.g. 300MB+) with some errors, JITWatch fails to fully load the log file the first time.  The symptom is that classes known to be JIT compiled are not listed as JIT compiled.   The workaround is simply to hit Reset and Start.   The second attempt will consistently load the entire log file.  
+For large log files (e.g. 300MB+), JITWatch may fail to fully load the log file the first time.  The symptom is that classes known to be JIT compiled are not listed as JIT compiled.   The workaround is simply to hit Reset and Start.   The second attempt will consistently load the entire log file.  
