@@ -13,6 +13,9 @@ The HotSpot VM writes LogCompilation information to a temporary file per JIT com
 
 If you stop the VM with SIGQUIT (kill -9) the VM does not combine the logs. Stopping the program with a System.exit() or using a SIGTERM (kill) signal will ensure the logs are combined.
 
+## OpenJDK does not include JavaFX, build of JITWatch fails.
+At this time, OpenJDK builds from AdoptOpenJDK do not include JavaFX libraries.   As a workaround, you can pull OpenJDK builds from other sources that do include this.  One suggestion is https://www.azul.com/downloads/zulu-community/.  Note that this site contains builds both with and without JavaFX so make sure you choose "JDK FX" and not just "JDK".
+
 ## Scrolling painfully slow in TriView in OpenJDK 8
 The combination of both recommendations below turned JITWatch from unusable to awesome for one user's experience.  Your mileage may vary but the tricks are worth noting.  
 ### JavaFX and unsupported GPU
