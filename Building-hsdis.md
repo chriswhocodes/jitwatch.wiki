@@ -1,13 +1,11 @@
 Instructions for building hsdis (for Windows) are here: [Building hsdis on Windows](http://dropzone.nfshost.com/hsdis.htm)
 
-Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux]
-(http://www.chrisnewland.com/building-hsdis-on-linux-amd64-on-debian-369)
+Instructions for building hsdis (for Linux) are here: [Building hsdis on Linux](http://www.chrisnewland.com/building-hsdis-on-linux-amd64-on-debian-369)
 
 Ready to use script for:
   1. [Ubuntu x64](https://gist.github.com/zajacmp3/0b779636c4a86da2c8576376a9634f64)
 
-Instructions for building hsdis (for Mac OSX) are here: [Building hsdis on Max OSX]
-(https://www.chrisnewland.com/updated-instructions-for-building-hsdis-on-osx-417)
+Instructions for building hsdis (for Mac OSX) are here: [Building hsdis on Max OSX](https://www.chrisnewland.com/updated-instructions-for-building-hsdis-on-osx-417)
 
 Note: On El Capitan with JDK 1.8u92 sources, you will need binutils 2.26 instead of binutils 2.24; more details are here: https://gist.github.com/tinkerware/5235deb4bacc8ea3d7bc9c3d3972e453
 
