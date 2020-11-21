@@ -26,8 +26,8 @@ I hope you find it useful :)
 
 ***
 
-### Download from Jenkins CI
-[Latest JITWatch jars built by CI](http://chriswhocodes.com:8080)
+### Download
+[Latest releases can be found here](https://github.com/AdoptOpenJDK/jitwatch/releases)
 
 ### Add as a maven dependency
 ```xml
