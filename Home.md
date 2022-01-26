@@ -28,14 +28,3 @@ I hope you find it useful :)
 
 ### Download
 [Latest releases can be found here](https://github.com/AdoptOpenJDK/jitwatch/releases)
-
-### Add as a maven dependency
-```xml
-  <dependencies>
-    <dependency>
-      <groupId>com.chrisnewland</groupId>
-      <artifactId>jitwatch</artifactId>
-      <version>1.0.0</version>
-    </dependency>
-  </dependencies>
-```
