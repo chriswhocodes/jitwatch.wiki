@@ -3,7 +3,7 @@ To generate the hotspot.log file used by JITWatch run your program with the foll
 
 ```
 -XX:+UnlockDiagnosticVMOptions
--XX:+TraceClassLoading
+-Xlog:class+load=info
 -XX:+LogCompilation
 ```
 
@@ -20,7 +20,7 @@ Along with this parameter is highly recommended to add `-XX:+DebugNonSafepoints`
 
 This requires you to use a debug JVM build or have built the hsdis (HotSpot disassembler) binary. The source for hsdis is part of OpenJDK and instructions for building it are here: [Building hsdis](https://github.com/AdoptOpenJDK/jitwatch/wiki/Building-hsdis)
 
-``-XX:+TraceClassLoading`` is required for JITWatch to build its class model.
+``-Xlog:class+load=info`` is required for JITWatch to build its class model; for Java 8 and older use `-XX:+TraceClassLoading` instead.
 
 ## Running JITWatch
 
